@@ -143,6 +143,10 @@ body{overflow-x:hidden}
 
 /* Hosted same-origin audio: native controls appear only if browser playback is rejected. */
 #weddingAudio{display:none}
+</style>
+<style>
+@media(max-width:640px){.hero .script{width:min-content;margin:16px auto 0}.closing .script{font-size:clamp(40px,13vw,48px)}}
+.closing-couple{white-space:nowrap}
 </style></head>
 <body>
 <div class="petals" id="petals"></div>
@@ -202,7 +206,7 @@ body{overflow-x:hidden}
 <div class="gallery-hint">Swipe or use the arrows to explore our memories · Tap a photo to view full screen</div>
 <div class="eyebrow">More beautiful memories coming soon</div></section>
 
-<div class="mural-band"></div><footer class="closing"><div class="script">With love, Vipin & Aiswarya</div><p>18 · 04 · 2027 &nbsp; | &nbsp; #VipinWedsAiswarya</p><div style="font-size:20px;color:#d7ad78">❧ ♥ ❧</div></footer>
+<div class="mural-band"></div><footer class="closing"><div class="script">With love, <span class="closing-couple">Vipin&nbsp;&amp;&nbsp;Aiswarya</span></div><p>18 · 04 · 2027 &nbsp; | &nbsp; #VipinWedsAiswarya</p><div style="font-size:20px;color:#d7ad78">❧ ♥ ❧</div></footer>
 </main>
 <div class="lightbox" id="lightbox" aria-label="Photo gallery viewer"><button id="closeLightbox" aria-label="Close gallery">×</button><div class="gallery-controls"><button id="prevPhoto" aria-label="Previous photo">‹</button><button id="nextPhoto" aria-label="Next photo">›</button></div><img id="lightboxImg" alt="Expanded wedding photo"><div class="gallery-caption" id="galleryCaption"></div></div><audio id="weddingAudio" preload="none" playsinline webkit-playsinline src="assets/wedding-song.mp3"> src="assets/wedding-song.mp3"></audio>\n<button class="sound-toggle" id="soundToggle" aria-label="Pause wedding music" title="Pause music">♫</button>
 <script>
