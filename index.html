@@ -147,6 +147,14 @@ body{overflow-x:hidden}
 <style>
 @media(max-width:640px){.hero .script{width:min-content;margin:16px auto 0}.closing .script{font-size:clamp(40px,13vw,48px)}}
 .closing-couple{white-space:nowrap}
+.door-open-button.va-door-seal{isolation:isolate;animation:vaSealBreath 3.2s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.door-open-button.va-door-seal img{position:relative;z-index:2;box-shadow:inset 0 0 0 2px rgba(255,231,170,.85),0 0 0 1px rgba(255,222,150,.8)}
+.door-open-button.va-door-seal::before{content:"";position:absolute;z-index:1;inset:-9px;border:1.5px solid rgba(255,220,143,.95);border-radius:50%;box-shadow:0 0 12px rgba(255,202,103,.72),inset 0 0 12px rgba(255,211,123,.25);pointer-events:none;animation:vaSealRipple 2.8s ease-out infinite}
+.door-open-button.va-door-seal::after{content:"";position:absolute;z-index:3;inset:-4px;border:1px solid rgba(255,239,194,.72);border-radius:50%;background:linear-gradient(115deg,transparent 30%,rgba(255,246,213,.42) 47%,transparent 61%);background-size:220% 100%;pointer-events:none;animation:vaSealShimmer 4.5s ease-in-out infinite}
+@keyframes vaSealBreath{0%,100%{filter:drop-shadow(0 0 8px rgba(255,211,123,.43)) drop-shadow(0 0 17px rgba(224,166,65,.22))}50%{filter:drop-shadow(0 0 14px rgba(255,225,155,.82)) drop-shadow(0 0 30px rgba(224,166,65,.45))}}
+@keyframes vaSealRipple{0%{transform:scale(.96);opacity:.9}75%,100%{transform:scale(1.13);opacity:0}}
+@keyframes vaSealShimmer{0%,65%,100%{background-position:120% 0;opacity:.28}82%{background-position:-120% 0;opacity:.9}}
+@media(prefers-reduced-motion:reduce){.door-open-button.va-door-seal,.door-open-button.va-door-seal::before,.door-open-button.va-door-seal::after{animation:none!important}}
 </style></head>
 <body>
 <div class="petals" id="petals"></div>
