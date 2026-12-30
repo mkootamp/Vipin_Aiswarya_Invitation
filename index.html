@@ -263,6 +263,18 @@ function stopMusic(){
   if(weddingAudio)weddingAudio.pause();
   syncMusicState();
 }
+function stopWeddingMusic(){
+  if(weddingAudio){
+    weddingAudio.pause();
+    weddingAudio.currentTime=0;
+  }
+  syncMusicState();
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='hidden')stopWeddingMusic();
+});
+window.addEventListener('pagehide',stopWeddingMusic);
+document.addEventListener('freeze',stopWeddingMusic);
 let doorsOpened=false;
 function openInvitationFromTap(){
   if(doorsOpened || !doorScene || !cover || !main)return;
